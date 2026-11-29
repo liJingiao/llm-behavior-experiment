@@ -8,6 +8,7 @@
 
 | 内容 | 阅读入口 |
 |---|---|
+| 65项实验组件编码手册（v1.5 融合定稿版） | [中文版 v1.5](coding/manual/实验组件_v1.5.md) · [English Edition v1.5](coding/manual/Experimental_Design_Components_v1.5_EN.md) · [中英术语与文献来源对照表](coding/manual/Terminology_and_Sources_v1.5.md) |
 | 训练后的65项机器行为实验组件 | [11月25日定稿组件库](coding/manual/machine_behavior_library_2026-11-25/README.md) · [完整组件手册](coding/manual/machine_behavior_library_2026-11-25/COMPONENTS.md) |
 | 如何用开发论文修订组件库 | [训练方法标准 v1.4](coding/manual/machine_behavior_library_2026-11-25/TRAINING_METHOD.md) · [集中改动记录与381项缺口去向](coding/manual/machine_behavior_library_2026-11-25/CHANGES.md) |
 | 历史训练材料 | [11月22日版本](coding/manual/machine_behavior_library_2026-11-22/README.md)：保留K方法与当时记录；当前完整正文和方法标准见上方11月25日版本。 |
