@@ -15,6 +15,7 @@
 | 训练前69项组件的定义与使用要求 | [组件手册v1.4](coding/manual/实验组件_v1.4.md) |
 | 旧243篇的组件支持与知识缺口 | [243篇分析成果](analysis/literature_component_coverage/README.md) |
 | 新109篇评测候选文献的方法需求与组件关系 | [109篇对应成果](analysis/test_candidate_component_matching/README.md) |
+| 首轮十个研究问题与筛选标准 | [十题原话与中文](analysis/test_question_selection/README.md) · [筛选标准](analysis/test_question_selection/SELECTION_STANDARD.md) · [工作簿与挑选依据](analysis/test_question_selection/首轮十个研究问题.xlsx) |
 
 论文正文与两批文献的筛选范围见[文献总入口](literature/README.md)。两批成果分别保留，具体用途和统计口径见下文。
 
@@ -54,7 +55,7 @@
 ```
 literature/     论文正文、文献索引与筛选依据
 coding/         组件手册、编码规则与论文设计和报告评分
-analysis/       组件知识覆盖分析与评测候选文献需求对应
+analysis/       组件知识覆盖、候选文献需求对应与研究问题选材
 components/     组件实现（预留）
 constructs/     构念体系与结构定义（预留）
 protocols/      实验协议及版本记录（预留）
